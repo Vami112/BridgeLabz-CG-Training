@@ -138,3 +138,14 @@ public class Question4 {
 
 ## Day 2
 
+### 5. Three-Factor Loan Approval Risk Tier Screener
+[View Solution](Day2/LoanApproval.java)
+
+### 6. Quadratic Equation Roots Nature and Value Finder
+[View Solution](Day2/QuadraticRoots.java)
+
+### 7. Hotel Room Tariff With Season, Weekend & Breakfast Rules
+[View Solution](Day2/HotelBillCalculator.java)
+
+### 8. Warehouse Four-Corner Overlap Rectangle Checker
+[View Solution](Day2/RectangleOverlap.java)
