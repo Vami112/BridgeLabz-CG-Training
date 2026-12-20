@@ -5,7 +5,7 @@
 | Question | Problem | Solution |
 |---|---|---|
 | Q1 | Annual Personal Income Tax Progressive Slab Calculator | [IncomeTaxCalculator.java](Day1/IncomeTaxCalculator.java) |
-| Q2 | Freight Cargo Multi-Zone Distance and Hazard Tariff | [FreightCargoCalculator.java](Day1/FreightCargoCalculator.java) |
+| Q2 | Freight Cargo Multi-Zone Distance and Hazard Tariff | [CargoCalculator.java](Day1/FreightCargoCalculator.java) |
 | Q3 | Calendar Next-Day Date Rollover Calculator | [NextDateCalculator.java](Day1/NextDateCalculator.java) |
 | Q4 | Clock Angle Between Hour and Minute Hands | [ClockAngleCalculator.java](Day1/ClockAngleCalculator.java) |
 
