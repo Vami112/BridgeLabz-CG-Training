@@ -22,7 +22,7 @@
 
 | Question | Problem | Solution |
 |---|---|---|
-| Q9 | University Ending Score & Honors Standing Converter | [HonorsScoreCalculator.java](Day3/HonorsScoreCalculator.java) |
+| Q9 | Energy Selector | [EnergySelector.java](Day3/EnergySelector.java) |
 | Q10 | Combined Access Rights Checker | [AccessRightsChecker.java](Day3/AccessRightsChecker.java) |
-| Q11 | Energy Selector | [EnergySelector.java](Day3/EnergySelector.java) |
+| Q11 | University Ending Score & Honors Standing Converter | [HonorsScoreCalculator.java](Day3/HonorsScoreCalculator.java) |
 | Q12 | Water Supply Meter Tiered Commercial Bill | [WaterSupplyBill.java](Day3/WaterSupplyBill.java) |
