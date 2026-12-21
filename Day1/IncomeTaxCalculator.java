@@ -37,9 +37,9 @@ public class IncomeTaxCalculator {
         double totalTax = baseTax + cess;
         double takeHome = income - totalTax;
 
-        System.out.printf("Base Tax       : Rs %.2f%n", baseTax);
-        System.out.printf("Cess (4%%)      : Rs %.2f%n", cess);
-        System.out.printf("Total Tax      : Rs %.2f%n", totalTax);
-        System.out.printf("Net Take-Home  : Rs %.2f%n", takeHome);
+        System.out.printf("Base Tax : Rs %.2f%n", baseTax);
+        System.out.printf("Cess (4%%) : Rs %.2f%n", cess);
+        System.out.printf("Total Tax : Rs %.2f%n", totalTax);
+        System.out.printf("Net Take-Home : Rs %.2f%n", takeHome);
     }
 }
