@@ -17,3 +17,12 @@
 | Q6 | Quadratic Equation Roots Calculator | [QuadraticRoots.java](Day2/QuadraticRoots.java) |
 | Q7 | Hotel Bill Calculator | [HotelBillCalculator.java](Day2/HotelBillCalculator.java) |
 | Q8 | Rectangle Overlap Calculator | [RectangleOverlap.java](Day2/RectangleOverlap.java) |
+
+## Day 3 - Java Programming
+
+| Question | Problem | Solution |
+|---|---|---|
+| Q9 | University Ending Score & Honors Standing Converter | [HonorsScoreCalculator.java](Day3/HonorsScoreCalculator.java) |
+| Q10 | Combined Access Rights Checker | [AccessRightsChecker.java](Day3/AccessRightsChecker.java) |
+| Q11 | Energy Selector | [EnergySelector.java](Day3/EnergySelector.java) |
+| Q12 | Water Supply Meter Tiered Commercial Bill | [WaterSupplyBill.java](Day3/WaterSupplyBill.java) |
