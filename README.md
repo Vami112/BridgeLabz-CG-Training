@@ -26,3 +26,11 @@
 | Q10 | Combined Access Rights Checker | [AccessRightsChecker.java](Day3/AccessRightsChecker.java) |
 | Q11 | University Ending Score & Honors Standing Converter | [HonorsScoreCalculator.java](Day3/HonorsScoreCalculator.java) |
 | Q12 | Water Supply Meter Tiered Commercial Bill | [WaterSupplyBill.java](Day3/WaterSupplyBill.java) |
+
+## Day 4 - Java Programming
+
+| Question | Problem | Solution |
+|---|---|---|
+| Q13 | Exact Change Coin & Note Minimum Breakdown | [ChangeBreakdown.java](Day4/ChangeBreakdown.java) |
+| Q14 | Train Arrival 24-Hour Time Addition With Day Wrap | [TrainArrival.java](Day4/TrainArrival.java) |
+| Q15 | Parcel Delivery Priority Lane Score Assigner | [ParcelPriority.java](Day4/ParcelPriority.java) |
