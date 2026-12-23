@@ -34,3 +34,11 @@
 | Q13 | Exact Change Coin & Note Minimum Breakdown | [ChangeBreakdown.java](Day4/ChangeBreakdown.java) |
 | Q14 | Train Arrival 24-Hour Time Addition With Day Wrap | [TrainArrival.java](Day4/TrainArrival.java) |
 | Q15 | Parcel Delivery Priority Lane Score Assigner | [ParcelPriority.java](Day4/ParcelPriority.java) |
+
+## Day 5 - Java Programming (Level 2)
+
+| Question | Problem | Solution |
+|---|---|---|
+| Q16 | Spiral Clockwise 3x3 Warehouse Shelf Walk | [SpiralMatrix.java](Day5/SpiralMatrix.java) |
+| Q17 | Grid 90-Degree Clockwise Floor Plan Rotator | [MatrixRotation.java](Day5/MatrixRotation.java) |
+| Q18 | Terrain Map Saddle-Point Lookout Spotter | [SaddlePoint.java](Day5/SaddlePoint.java) |
