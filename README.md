@@ -39,6 +39,6 @@
 
 | Question | Problem | Solution |
 |---|---|---|
-| Q16 | Spiral Clockwise 3x3 Warehouse Shelf Walk | [SpiralMatrix.java](Day5/SpiralMatrix.java) |
-| Q17 | Grid 90-Degree Clockwise Floor Plan Rotator | [MatrixRotation.java](Day5/MatrixRotation.java) |
-| Q18 | Terrain Map Saddle-Point Lookout Spotter | [SaddlePoint.java](Day5/SaddlePoint.java) |
+| Q1 | Spiral Clockwise 3x3 Warehouse Shelf Walk | [SpiralMatrix.java](Day5/SpiralMatrix.java) |
+| Q2 | Grid 90-Degree Clockwise Floor Plan Rotator | [MatrixRotation.java](Day5/MatrixRotation.java) |
+| Q3 | Terrain Map Saddle-Point Lookout Spotter | [SaddlePoint.java](Day5/SaddlePoint.java) |
